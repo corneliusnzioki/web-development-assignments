@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced HTML5 Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        header, main, footer {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+        h1, h2, h3 {
+            color: #333;
+            
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+        table, th, td {
+            border: 1px solid #bbb;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        form {
+            background: #f1f1f1;
+            padding: 15px;
+            border-radius: 6px;
+        }
+        fieldset {
+            border: 1px solid #aaa;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin-top: 8px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            width: auto;
+            background: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        input[type="submit"]:hover {
+            background: #0056b3;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HTML5 Advanced Content & Forms</h1>
+    <p>This page demonstrates lists, tables, media, and a complete HTML5 form with native validation attributes.</p>
+</header>
+
+<main>
+
+    <!-- Lists -->
+    <section>
+        <h2>Popular Web Technologies</h2>
+        <ul>
+            <li>HTML5 - Structure of web content</li>
+            <li>CSS3 - Styling and layout</li>
+            <li>JavaScript - Interactivity</li>
+        </ul>
+
+        <h3>Steps in Building a Website</h3>
+        <ol>
+            <li>Plan the structure</li>
+            <li>Create the HTML layout</li>
+            <li>Add CSS styling</li>
+            <li>Enhance with JavaScript</li>
+        </ol>
+    </section>
+
+    <!-- Table -->
+    <section>
+        <h2>Browser Comparison Table</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Browser</th>
+                    <th>Developer</th>
+                    <th>Release Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Google Chrome</td>
+                    <td>Google</td>
+                    <td>2008</td>
+                </tr>
+                <tr>
+                    <td>Mozilla Firefox</td>
+                    <td>Mozilla Foundation</td>
+                    <td>2004</td>
+                </tr>
+                <tr>
+                    <td>Safari</td>
+                    <td>Apple</td>
+                    <td>2003</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Media -->
+    <section>
+        <h2>Media Examples</h2>
+        <figure>
+            <img src="banner.jpg" alt="Website Banner" width="100%">
+            <figcaption>This is me making fun of my new skills!!.</figcaption>
+        </figure>
+
+        <h3>Audio Example</h3>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <h3>Video Example</h3>
+        <video controls width="100%">
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <!-- HTML5 Form -->
+    <section>
+        <h2>Registration Form</h2>
+        <form action="#" method="post" autocomplete="on">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Cornelius Nzioki" value="Cornelius Nzioki" required minlength="3">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="nziokicornelius8@gmail.com" value="nziokicornelius8@gmail.com" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+254790292063" value="+254790292063" pattern="^\+?[0-9]{10,15}$" required>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Details</legend>
+
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Cornelius123" required minlength="4">
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Enter password" required minlength="6">
+
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter password" required minlength="6" readonly>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+
+                <label for="gender">Gender:</label>
+                <select id="gender" name="gender" required>
+                    <option value="">--Select--</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+
+                <label>Subscription Plan:</label>
+                <input type="radio" id="basic" name="plan" value="Basic" required>
+                <label for="basic">Basic</label>
+                <input type="radio" id="premium" name="plan" value="Premium">
+                <label for="premium">Premium</label>
+
+                <label>
+                    <input type="checkbox" name="terms" required> I agree to the Terms & Conditions
+                </label>
+            </fieldset>
+
+            <input type="submit" value="Submit Form">
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 Cornelius Nzioki, All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
